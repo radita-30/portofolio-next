@@ -31,7 +31,6 @@ export async function generateMetadata({ params }) {
       siteName: "Portofolio Radita Oktavia Eka Putri",
       locale: "id_ID",
       type: "article",
-      images: [item.gambar_url],
     },
   };
 }
