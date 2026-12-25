@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import { Toaster } from "@/components/ui/sonner";
 
 const geistSans = Geist({
   variable: "--font-sans",
@@ -14,12 +15,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://portofolio-radita.vercel.app"),
   title: {
-    default: "Radita Putri | Portofolio",
-    template: "%s | Radita Putri",
+    default: "Radita Oktavia Eka Putri | Portofolio",
+    template: "%s | Radita Oktavia Eka Putri",
   },
-  description:
-    "Portofolio Radita Putri, siswa SMK calon Junior Web Developer di Kelas Industri UBIG.",
+  description: "Portofolio Radita Oktavia Eka Putri, siswa SMK calon Junior Web Developer di Kelas Industri UBIG.",
+  openGraph: {
+    title: "Radita Oktavia Eka Putri | Portofolio",
+    description: "Portofolio Radita Oktavia Eka Putri, siswa SMK calon Junior Web Developer di Kelas Industri UBIG.",
+    url: "/",
+    siteName: "Portofolio Radita Oktavia Eka Putri",
+    locale: "id_ID",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -32,6 +41,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <Toaster position="top-center" />
       </body>
     </html>
   );
