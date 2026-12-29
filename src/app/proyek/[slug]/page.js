@@ -44,12 +44,12 @@ export default async function DetailProyek({ params }) {
   }
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-10">
+    <main className="mx-auto w-full max-w-3xl px-4 py-10">
       <Link href="/proyek" className="text-sm font-semibold text-aksen hover:underline">
         &larr; Kembali ke daftar proyek
       </Link>
       <h1 className="mt-4 text-3xl font-bold text-primary md:text-4xl">{item.judul}</h1>
-      <div className="mt-3 flex items-center gap-3">
+      <div className="mt-3 flex flex-wrap items-center gap-3">
         <Badge>{item.kategori}</Badge>
         <span className="text-muted-foreground">Dibuat di {item.minggu}</span>
       </div>

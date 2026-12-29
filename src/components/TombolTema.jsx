@@ -25,7 +25,7 @@ export default function TombolTema() {
     <Button
       variant="outline"
       onClick={gantiTema}
-      className="w-32 border-white bg-transparent text-white hover:bg-aksen hover:text-white"
+      className="w-28 shrink-0 border-white bg-transparent text-xs text-white hover:bg-aksen hover:text-white sm:w-32 sm:text-sm"
     >
       {gelap ? "Mode Terang" : "Mode Gelap"}
     </Button>

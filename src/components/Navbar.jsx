@@ -17,12 +17,12 @@ export default function Navbar() {
 
   return (
     <header className="bg-utama text-white">
-      <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
-        <Link href="/" className="font-bold">
+      <nav className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4">
+        <Link href="/" className="text-sm font-bold sm:text-base">
           Radita Oktavia Eka Putri
         </Link>
 
-        <ul className="flex gap-6 text-sm">
+        <ul className="order-3 flex w-full flex-wrap gap-x-4 gap-y-2 text-sm md:order-none md:w-auto md:gap-6">
           {menu.map((item) => {
             // Kode 6.5: menu aktif termasuk halaman detail
             let aktif = pathname.startsWith(item.href);

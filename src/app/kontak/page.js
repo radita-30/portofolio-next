@@ -40,7 +40,7 @@ export default function Kontak() {
               <li>
                 <a
                   href="mailto:radita104@smp.belajar.id"
-                  className="text-primary hover:underline"
+                  className="break-all text-primary hover:underline"
                 >
                   radita104@smp.belajar.id
                 </a>

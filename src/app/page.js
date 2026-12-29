@@ -31,7 +31,7 @@ export default async function Home() {
     .order("id");
 
   return (
-    <main className="mx-auto max-w-5xl space-y-8 px-4 py-10">
+    <main className="mx-auto w-full max-w-5xl space-y-8 px-4 py-10">
       <Hero
         nama="Radita Oktavia Eka Putri"
         tagline="Siswa kelas XI PPLG, calon Junior Web Developer di Kelas Industri UBIG."

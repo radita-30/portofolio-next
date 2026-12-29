@@ -40,7 +40,7 @@ export default async function Kelola() {
 
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-10">
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-bold text-primary">Kelola Data</h1>
         <form action={keluarKelola}>
           <Button type="submit" variant="outline">
@@ -49,7 +49,7 @@ export default async function Kelola() {
         </form>
       </div>
 
-      <div className="mt-8 flex items-center justify-between">
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-2xl font-bold text-primary">Proyek</h2>
         <Link href="/kelola/proyek/baru" className={buttonVariants()}>
           Tambah Proyek
@@ -64,7 +64,7 @@ export default async function Kelola() {
                 {item.kategori} &middot; {item.minggu}
               </CardDescription>
             </CardHeader>
-            <CardContent className="flex gap-2">
+            <CardContent className="flex flex-wrap gap-2">
               <Link href={`/kelola/proyek/${item.id}`} className={buttonVariants({ variant: "outline", size: "sm" })}>
                 Ubah
               </Link>
@@ -88,7 +88,7 @@ export default async function Kelola() {
               <CardDescription>{item.pesan}</CardDescription>
               {item.disematkan && <Badge>Disematkan</Badge>}
             </CardHeader>
-            <CardContent className="flex gap-2">
+            <CardContent className="flex flex-wrap gap-2">
               <form action={sematkanPesan}>
                 <input type="hidden" name="id" value={item.id} />
                 <input type="hidden" name="sematkan" value={item.disematkan ? "tidak" : "ya"} />
